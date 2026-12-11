@@ -36,7 +36,7 @@ When screening a bug, classify it into one of these states:
 - **READY**: Meets all 5 points. Generate the Card Proposal below for the maintainer.
 - **NEEDS_INFO**: Fails point 1, 2, or 4. Draft a polite request for logs or clarification (see `references/comment-templates.md`).
 - **OUT_OF_SCOPE**: Issue lies outside Agama scope (e.g. kernel panic, systemd, wicked; for YaST bugs not affecting Agama, close as WONTFIX; see `references/queries.md`).
-- **DUPLICATE**: Same root cause as an existing issue. Suggest duplicate resolution.
+- **DUPLICATE**: Same root cause as an existing issue (including closed/resolved issues awaiting next QU). Suggest duplicate resolution.
 
 ---
 

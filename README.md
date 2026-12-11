@@ -114,10 +114,9 @@ agama-bugzilla-ai/
     │       └── agama-bugzilla-screener -> ../../agama-bugzilla-screener (Symlink)
     ├── agama-bugzilla-screener/    # Single source of truth for skill & references
     │   ├── SKILL.md
-    │   ├── README.md
     │   └── references/
     │       ├── team-members.md     # Team roster, verified emails, domain backups
-    │       ├── card-readiness.md   # 4-point checklist and GitHub card template
+    │       ├── card-readiness.md   # 5-point checklist and GitHub card template
     │       ├── comment-templates.md # Copy-paste comment drafts & reports
     │       └── queries.md          # Quicksearch syntax & triage queries
     └── agama-bugzilla-screener.skill # Packaged skill bundle

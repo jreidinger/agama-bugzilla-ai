@@ -36,7 +36,7 @@ When asked *"which bugs needs my attention"* or *"what are my duties as maintain
 4. **Triage Action — Incoming Untriaged Bugzilla & GitHub Issues**:
    - Query active Agama Bugzilla bugs without active needinfo, and check untriaged GitHub issues in the [Agama triage view](https://github.com/orgs/agama-project/projects/2/views/3).
    - **Filter Out Already-Triaged Bugs**: Exclude any bug with a GitHub issue link in its `url` field or comments (see [references/queries.md](references/queries.md)).
-   - For remaining untriaged bugs, evaluate against the 5-point checklist ([references/card-readiness.md](references/card-readiness.md)) to classify: **Card Ready** (with proper issue type set), **Needs Logs** (request via `agama logs store` or Web UI), **Out of Scope** (reassign or WONTFIX), or **Duplicate**.
+   - For remaining untriaged bugs, evaluate against the 5-point checklist ([references/card-readiness.md](references/card-readiness.md)) to classify: **Card Ready** (with proper issue type set), **Needs Logs** (request via `agama logs store` or Web UI), **Out of Scope** (reassign or WONTFIX), or **Duplicate** (search all bug statuses, including `RESOLVED`/`CLOSED` as users often report issues already fixed but awaiting the next QU).
 5. **Output Action Plan**:
    - Format using Section 7 of [references/comment-templates.md](references/comment-templates.md).
 

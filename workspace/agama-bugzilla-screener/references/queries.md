@@ -86,10 +86,21 @@ component:Agama status:NEW,CONFIRMED,REOPENED -flag:needinfo?
    - Inspect comments via `bug_comments(bug_id=id)`:
    - If any comment mentions an Agama GitHub issue link (e.g., `github.com/agama-project/.../issues/<id>` or `github.com/.../issues/<id>` or "Card created in Agama backlog"): **Exclude from untriaged list** (already triaged).
 3. If neither contains a GitHub issue link, **treat as untriaged work to do** and evaluate:
-   - **Card Ready**: Meets the 4-point checklist (see `references/card-readiness.md`).
+   - **Card Ready**: Meets the 5-point checklist (see `references/card-readiness.md`).
    - **Needs Info**: Missing logs -> Draft comment asking for `agama logs store` or Web UI download, set `needinfo? <reporter>`.
    - **Out of Scope**: Issue is kernel/storage driver/systemd/wicked -> Draft reassignment comment.
-   - **Duplicate**: Matches an existing issue -> Draft duplicate closure.
+   - **Duplicate**: Matches an existing issue -> Draft duplicate closure (see Duplicate Search Query below).
+
+### Duplicate Search Query (Including Closed / Resolved Bugs)
+When searching for potential duplicates, **never restrict the search to open bugs**. Users often test already-released media or packages and report issues that have already been fixed in git/OBS but are waiting for release in the next Quarterly Update (QU) or snapshot.
+
+- **Search Query**:
+  ```text
+  ALL component:Agama <keywords>
+  ```
+  *(Or: `ALL product:Agama <keywords>`)*
+- **Rule**: Search across **all** bug statuses, explicitly including `RESOLVED` and `CLOSED` (e.g. `RESOLVED FIXED`).
+- **If duplicate is `RESOLVED FIXED` awaiting QU**: State in the duplicate closure comment that the fix has already been implemented and is queued for the next Quarterly Update (QU) / snapshot.
 
 ---
 

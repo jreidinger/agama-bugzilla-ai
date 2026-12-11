@@ -105,6 +105,15 @@ This issue has the same root cause as bug #<ORIGINAL_BUG_ID> (<Summary of origin
 Marking as duplicate of #<ORIGINAL_BUG_ID> to keep all discussions in one place.
 ```
 
+### Template: Duplicate of Resolved Bug (Awaiting Next QU / Release)
+```text
+Hello,
+
+This issue is a duplicate of bug #<ORIGINAL_BUG_ID> (<Summary of original bug>), which has already been resolved and is currently waiting for release in the next Quarterly Update (QU) / snapshot.
+
+Marking as duplicate of #<ORIGINAL_BUG_ID>.
+```
+
 **Maintainer Action**:
 - Set status to `RESOLVED` / `CLOSED`
 - Resolution: `DUPLICATE`
@@ -210,7 +219,7 @@ Use when the maintainer asks *"which bugs needs my attention"* or *"what are my 
 - [bsc#<ID>](https://bugzilla.suse.com/show_bug.cgi?id=<ID>) - **<Summary>**
   - **Status Evaluation**: <READY_FOR_CARD | NEEDS_LOGS | OUT_OF_SCOPE | DUPLICATE>
   - **Reason**: <Brief justification>
-  - **Action**: <Prepared Card proposal / draft comment asking for `agama logs store` or web UI / target reassignment>
+  - **Action**: <Prepared Card proposal / draft comment requesting logs / reassignment / draft duplicate closure comment>
 *(If none: "✅ No untriaged Agama bugs waiting.")*
 
 #### 5. 📝 Action Checklist for Today's Shift
